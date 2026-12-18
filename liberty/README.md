@@ -26,7 +26,7 @@ liberty/
 ```bash
 cd liberty
 python3 score/compose.py                     # → out/score.wav (+ out/score.mid)   ≈ 3 min the first time
-node render.mjs --audio out/score.wav        # → out/liberty.mp4                    ≈ 7 min on 4 cores
+node render.mjs --audio out/score.wav        # → out/liberty.mp4                    ≈ 8 min on 4 cores
 ```
 
 ---
@@ -169,7 +169,7 @@ node render.mjs --stills 3.75,46.88,82.5          # review stills (PNG)
 node render.mjs --frames                          # PNG sequence in out/frames/ (no encode)
 ```
 
-A full 1080p30 render is 4,050 frames. With 4 workers it takes about 7 minutes on a 4-core machine. Frames are piped straight into FFmpeg, so no intermediate frames touch the disk. Set `CHROMIUM_PATH=/path/to/chrome` to use a specific browser binary.
+A full 1080p30 render is 4,050 frames. With 4 workers it takes about 8 minutes on a 4-core machine. Frames are piped straight into FFmpeg, so no intermediate frames touch the disk. Set `CHROMIUM_PATH=/path/to/chrome` to use a specific browser binary.
 
 ### Manual FFmpeg steps (from a PNG sequence)
 
