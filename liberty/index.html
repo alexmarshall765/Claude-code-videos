@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>LIBERTY — The American Project</title>
+<title>LIBERTY — The American Project · Epic Cut</title>
 <style>
   /* Fonts are vendored (SIL Open Font License) so renders are identical offline. */
   @font-face { font-family: "Cinzel"; src: url(fonts/Cinzel.woff2) format("woff2"); font-weight: 400 900; font-display: block; }
@@ -27,11 +27,15 @@
 <body>
 <div id="stage"><canvas id="c" width="1920" height="1080"></canvas></div>
 <div id="ui">
-  <button id="play">PAUSE</button>
+  <button id="play">PLAY</button>
   <span id="clock">0:00.0</span>
   <input id="scrub" type="range" min="0" max="135" step="0.01" value="0">
   <select id="jump"></select>
 </div>
-<script src="liberty.js"></script>
+<script src="timeline.js"></script>
+<script src="js/core.js"></script>
+<script src="js/plates.js"></script>
+<script src="js/scenes.js"></script>
+<script src="js/film.js"></script>
 </body>
 </html>
