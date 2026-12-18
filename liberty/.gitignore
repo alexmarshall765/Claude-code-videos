@@ -2,3 +2,4 @@ out/
 node_modules/
 *.mp4
 *.wav
+__pycache__/
